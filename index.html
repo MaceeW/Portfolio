@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Macee Weisenburger — Data Visualization Portfolio</title>
+  <meta
+    name="description"
+    content="Editorial data visualization and interactive graphics portfolio of Macee Weisenburger, Senior at Purdue University."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            canvas: "#FAF8F5",
+            linen: "#F3EFE8",
+            ink: "#1E1E1E",
+            accent: "#235347",
+            "accent-hover": "#1A4036",
+            "accent-soft": "#E9F1EE"
+          },
+          fontFamily: {
+            serif: ["Fraunces", "Georgia", "Times New Roman", "serif"],
+            sans: ["Plus Jakarta Sans", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "sans-serif"],
+            mono: ["JetBrains Mono", "ui-monospace", "SFMono-Regular", "Menlo", "monospace"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-canvas text-ink font-sans antialiased selection:bg-accent selection:text-white">
+  <a
+    href="#main-content"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-accent focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:text-sm focus:font-medium"
+  >
+    Skip to content
+  </a>
+
+  <!-- Top Navigation & Editorial Hero -->
+  <header class="bg-canvas pt-6 pb-16 sm:pb-20">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <!-- Navigation Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-4 pb-8">
+        <div class="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm text-neutral-600">
+          <span class="font-serif text-lg font-semibold text-ink tracking-tight">Macee Weisenburger</span>
+          <span class="text-neutral-400">·</span>
+          <span>West Lafayette, Indiana</span>
+          <span class="text-neutral-400">·</span>
+          <span>Purdue University, Class of 2027</span>
+        </div>
+
+        <nav class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-medium text-neutral-700" aria-label="Primary">
+          <a href="#projects" class="hover:text-accent transition-colors duration-200">Projects</a>
+          <a href="#skills" class="hover:text-accent transition-colors duration-200">Skills</a>
+          <a href="#experience" class="hover:text-accent transition-colors duration-200">Experience</a>
+          <a href="./Resume%202025.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors duration-200">Resume ↗</a>
+          <a href="mailto:maceew2001@gmail.com" class="px-4 py-2 rounded-xl bg-accent text-white hover:bg-accent-hover transition-colors duration-200">
+            Get in touch
+          </a>
+        </nav>
+      </div>
+
+      <!-- De-boxed Editorial Hero Card -->
+      <div class="hero-surface grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 p-8 sm:p-12 rounded-2xl bg-white">
+        <div class="lg:col-span-7 flex flex-col justify-center">
+          <h1 class="font-serif text-3xl sm:text-5xl font-semibold tracking-tight leading-[1.12] text-ink">
+            Data visualization &amp; interactive graphics systems
+          </h1>
+          <p class="mt-5 max-w-2xl text-base sm:text-lg leading-relaxed text-neutral-600">
+            Senior at Purdue University Polytechnic Institute pursuing a Bachelor of Data Visualization
+            with a concentration in Data Analytics. I design D3.js network explorers, multi-season
+            statistical essays, and approachable, browser-native visual interfaces.
+          </p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-3.5">
+            <a
+              href="#projects"
+              class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-accent text-white hover:bg-accent-hover transition-colors duration-200 text-sm font-semibold"
+            >
+              View case studies ↓
+            </a>
+            <a
+              href="./Resume%202025.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-linen text-ink hover:bg-neutral-200 transition-colors duration-200 text-sm font-semibold"
+            >
+              Open resume ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 p-6 sm:p-7 rounded-xl bg-canvas flex flex-col justify-between">
+          <div class="space-y-4 text-sm">
+            <div class="flex justify-between items-baseline gap-4 pb-3 border-b border-neutral-200/70">
+              <span class="text-neutral-500">Degree</span>
+              <span class="text-ink font-medium text-right">Bachelor of Data Visualization</span>
+            </div>
+            <div class="flex justify-between items-baseline gap-4 pb-3 border-b border-neutral-200/70">
+              <span class="text-neutral-500">Concentration</span>
+              <span class="text-ink font-medium text-right">Data analytics</span>
+            </div>
+            <div class="flex justify-between items-baseline gap-4 pb-3 border-b border-neutral-200/70">
+              <span class="text-neutral-500">Department</span>
+              <span class="text-ink font-medium text-right">Computer graphics technology</span>
+            </div>
+            <div class="flex justify-between items-baseline gap-4">
+              <span class="text-neutral-500">Published builds</span>
+              <span class="font-mono text-xs px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-medium">5 live projects</span>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-neutral-200/70 flex items-center justify-between text-xs text-neutral-500">
+            <span>West Lafayette, Indiana</span>
+            <span class="font-mono text-ink">Class of 2027</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Selected Projects Section -->
+    <section id="projects" class="py-16 sm:py-20 bg-linen">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-5 mb-10">
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-ink">
+            Selected projects
+          </h2>
+
+          <div class="inline-flex flex-wrap items-center gap-1.5 p-1.5 rounded-xl bg-white/80 editorial-shadow-sm text-sm font-medium" role="toolbar" aria-label="Filter projects">
+            <button type="button" class="filter-btn px-4 py-2 rounded-lg bg-accent text-white transition-colors duration-200" data-filter="all">
+              All <span class="font-mono text-xs opacity-85 ml-1">5</span>
+            </button>
+            <button type="button" class="filter-btn px-4 py-2 rounded-lg text-neutral-600 hover:bg-linen transition-colors duration-200" data-filter="dataviz">
+              Data visualization <span class="font-mono text-xs opacity-75 ml-1">3</span>
+            </button>
+            <button type="button" class="filter-btn px-4 py-2 rounded-lg text-neutral-600 hover:bg-linen transition-colors duration-200" data-filter="web">
+              Interactive web <span class="font-mono text-xs opacity-75 ml-1">2</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Editorial Project Cards -->
+        <div id="projectsList" class="space-y-8">
+
+          <!-- 01: MiniProject2 -->
+          <article class="project-row editorial-card grid grid-cols-1 lg:grid-cols-12 gap-8 p-6 sm:p-8 rounded-2xl bg-white" data-category="dataviz">
+            <div class="lg:col-span-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-xs mb-4">
+                  <span class="font-mono text-neutral-500">1 · MiniProject2</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-medium">D3.js v7 · Network</span>
+                </div>
+
+                <h3 class="font-serif text-2xl font-semibold tracking-tight text-ink">
+                  Oceanus Music Network
+                </h3>
+                <p class="mt-3 text-sm sm:text-[15px] leading-relaxed text-neutral-600">
+                  Liner-notes exploratory interface tracing stylistic lineage, artist collaborations,
+                  and cross-genre musical influence (2010–2040) around Oceanus Folk and Sailor Shift.
+                </p>
+
+                <dl class="mt-6 space-y-2.5 text-sm">
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Dataset</dt>
+                    <dd class="text-right text-ink"><span class="font-mono text-xs">3,644</span> works · <span class="font-mono text-xs">6,546</span> links (6 Json files)</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Tech stack</dt>
+                    <dd class="text-right text-ink">D3.js v7, vector graphics, JavaScript</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Execution</dt>
+                    <dd class="text-right text-ink">3-tab interactive explorer</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2">
+                    <dt class="text-neutral-500 shrink-0">Fields</dt>
+                    <dd class="text-right text-ink">Brushed timeline, ego graph, comparison</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="mt-6 pt-4 flex flex-wrap gap-3">
+                <a
+                  href="https://maceew.github.io/MiniProject2/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-4 py-2.5 rounded-xl bg-accent text-white hover:bg-accent-hover transition-colors duration-200 text-sm font-medium"
+                >
+                  Open live ↗
+                </a>
+                <button
+                  type="button"
+                  class="toggle-live-btn px-4 py-2.5 rounded-xl bg-linen text-ink hover:bg-neutral-200 transition-colors duration-200 text-sm font-medium"
+                  data-url="https://maceew.github.io/MiniProject2/"
+                  data-title="Oceanus Music Network"
+                >
+                  Load interactive frame
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 rounded-xl bg-canvas p-4 sm:p-5 flex items-center justify-center media-slot">
+              <div class="w-full media-visual">
+                <svg viewBox="0 0 640 360" class="w-full h-auto" role="img" aria-label="Oceanus Music Network preview diagram">
+                  <rect width="640" height="360" rx="12" fill="#FAF8F5" />
+                  <text x="24" y="28" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">Timeline &amp; diffusion (2010–2040) · brush window active</text>
+                  <line x1="24" y1="42" x2="616" y2="42" stroke="#E7E0D4" />
+
+                  <rect x="210" y="56" width="132" height="120" rx="6" fill="#235347" fill-opacity="0.08" stroke="#235347" stroke-width="1" stroke-dasharray="3 2" />
+                  <rect x="30" y="152" width="16" height="24" rx="3" fill="#DDD6CA" />
+                  <rect x="54" y="144" width="16" height="32" rx="3" fill="#DDD6CA" />
+                  <rect x="78" y="136" width="16" height="40" rx="3" fill="#C4BCB0" />
+                  <rect x="102" y="128" width="16" height="48" rx="3" fill="#C4BCB0" />
+                  <rect x="126" y="114" width="16" height="62" rx="3" fill="#9E9689" />
+                  <rect x="150" y="102" width="16" height="74" rx="3" fill="#9E9689" />
+                  <rect x="174" y="96" width="16" height="80" rx="3" fill="#6F685E" />
+                  <rect x="198" y="80" width="16" height="96" rx="3" fill="#1E1E1E" />
+                  <rect x="222" y="64" width="16" height="112" rx="3" fill="#235347" />
+                  <rect x="246" y="72" width="16" height="104" rx="3" fill="#235347" />
+                  <rect x="270" y="88" width="16" height="88" rx="3" fill="#235347" />
+                  <rect x="294" y="98" width="16" height="78" rx="3" fill="#6F685E" />
+                  <rect x="318" y="110" width="16" height="66" rx="3" fill="#6F685E" />
+                  <rect x="342" y="124" width="16" height="52" rx="3" fill="#9E9689" />
+                  <rect x="366" y="136" width="16" height="40" rx="3" fill="#C4BCB0" />
+                  <line x1="24" y1="176" x2="394" y2="176" stroke="#1E1E1E" stroke-width="1" />
+                  <text x="222" y="194" fill="#235347" font-family="JetBrains Mono, monospace" font-size="9.5">2028 breakout</text>
+
+                  <line x1="414" y1="54" x2="414" y2="336" stroke="#E7E0D4" />
+                  <text x="432" y="68" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">Ego network · Sailor Shift</text>
+                  <line x1="524" y1="168" x2="462" y2="122" stroke="#C4BCB0" stroke-width="1.4" />
+                  <line x1="524" y1="168" x2="584" y2="124" stroke="#C4BCB0" stroke-width="1.4" />
+                  <line x1="524" y1="168" x2="458" y2="218" stroke="#235347" stroke-width="1.8" />
+                  <line x1="524" y1="168" x2="588" y2="214" stroke="#1E1E1E" stroke-width="1.4" />
+                  <line x1="524" y1="168" x2="524" y2="248" stroke="#C4BCB0" stroke-width="1.4" />
+                  <circle cx="462" cy="122" r="8" fill="#1E1E1E" />
+                  <circle cx="584" cy="124" r="9" fill="#6F685E" />
+                  <circle cx="458" cy="218" r="8" fill="#235347" />
+                  <circle cx="588" cy="214" r="10" fill="#5C574F" />
+                  <circle cx="524" cy="248" r="7" fill="#9E9689" />
+                  <circle cx="524" cy="168" r="16" fill="#235347" stroke="#FAF8F5" stroke-width="2.5" />
+                  <text x="524" y="286" text-anchor="middle" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="10">Chao Tan · Maya Jensen · Ivy Echos</text>
+
+                  <line x1="24" y1="216" x2="394" y2="216" stroke="#E7E0D4" />
+                  <text x="24" y="236" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">Head-to-head yearly trajectories</text>
+                  <polyline points="28,312 72,306 118,292 164,268 210,250 256,262 302,278 348,294 388,302" fill="none" stroke="#235347" stroke-width="2.2" />
+                  <polyline points="28,320 72,318 118,308 164,296 210,288 256,284 302,292 348,304 388,314" fill="none" stroke="#1E1E1E" stroke-width="1.5" stroke-dasharray="4 3" />
+                  <line x1="24" y1="332" x2="394" y2="332" stroke="#E7E0D4" />
+                </svg>
+              </div>
+              <div class="w-full hidden media-iframe-wrap"></div>
+            </div>
+          </article>
+
+          <!-- 02: 470FinalProject -->
+          <article class="project-row editorial-card grid grid-cols-1 lg:grid-cols-12 gap-8 p-6 sm:p-8 rounded-2xl bg-white" data-category="dataviz">
+            <div class="lg:col-span-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-xs mb-4">
+                  <span class="font-mono text-neutral-500">2 · 470FinalProject</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-medium">Course 470 · Capstone</span>
+                </div>
+
+                <h3 class="font-serif text-2xl font-semibold tracking-tight text-ink">
+                  Beyond the Finish Line: Women in the Summer Olympics
+                </h3>
+                <p class="mt-3 text-sm sm:text-[15px] leading-relaxed text-neutral-600">
+                  Interactive historical visual essay analyzing women’s participation, sport access,
+                  medal distribution, and athlete ages across 29 Summer Olympic Games (1896–2016).
+                </p>
+
+                <dl class="mt-6 space-y-2.5 text-sm">
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Dataset</dt>
+                    <dd class="text-right text-ink"><span class="font-mono text-xs">29</span> editions · <span class="font-mono text-xs">52</span> sports (1896–2016)</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Tech stack</dt>
+                    <dd class="text-right text-ink">Vanilla JavaScript, custom vector graphics</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Execution</dt>
+                    <dd class="text-right text-ink">2-page narrative &amp; year comparison</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2">
+                    <dt class="text-neutral-500 shrink-0">Fields</dt>
+                    <dd class="text-right text-ink">52-sport matrix, medal waffle, age swarm</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="mt-6 pt-4 flex flex-wrap gap-3">
+                <a
+                  href="https://maceew.github.io/470FinalProject/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-4 py-2.5 rounded-xl bg-accent text-white hover:bg-accent-hover transition-colors duration-200 text-sm font-medium"
+                >
+                  Open live ↗
+                </a>
+                <button
+                  type="button"
+                  class="toggle-live-btn px-4 py-2.5 rounded-xl bg-linen text-ink hover:bg-neutral-200 transition-colors duration-200 text-sm font-medium"
+                  data-url="https://maceew.github.io/470FinalProject/"
+                  data-title="Beyond the Finish Line"
+                >
+                  Load interactive frame
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 rounded-xl bg-canvas p-4 sm:p-5 flex items-center justify-center media-slot">
+              <div class="w-full media-visual">
+                <svg viewBox="0 0 640 360" class="w-full h-auto" role="img" aria-label="Women in the Summer Olympics preview diagram">
+                  <rect width="640" height="360" rx="12" fill="#FAF8F5" />
+                  <text x="24" y="28" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">Edition timeline (1896 Athina → 2016 Rio) · 10 turning points</text>
+                  <line x1="24" y1="42" x2="616" y2="42" stroke="#E7E0D4" />
+
+                  <line x1="24" y1="60" x2="616" y2="60" stroke="#DDD6CA" stroke-width="3" stroke-linecap="round" />
+                  <line x1="24" y1="60" x2="540" y2="60" stroke="#235347" stroke-width="3" stroke-linecap="round" />
+                  <circle cx="540" cy="60" r="6" fill="#235347" />
+
+                  <text x="24" y="94" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">52-sport access grid</text>
+                  <g transform="translate(24, 108)">
+                    <rect x="0" y="0" width="16" height="16" rx="4" fill="#235347" />
+                    <rect x="20" y="0" width="16" height="16" rx="4" fill="#235347" />
+                    <rect x="40" y="0" width="16" height="16" rx="4" fill="#6F685E" />
+                    <rect x="60" y="0" width="16" height="16" rx="4" fill="#235347" />
+                    <rect x="80" y="0" width="16" height="16" rx="4" fill="#C4BCB0" />
+                    <rect x="100" y="0" width="16" height="16" rx="4" fill="#235347" />
+                    <rect x="120" y="0" width="16" height="16" rx="4" fill="#E7E0D4" />
+
+                    <rect x="0" y="20" width="16" height="16" rx="4" fill="#235347" />
+                    <rect x="20" y="20" width="16" height="16" rx="4" fill="#6F685E" />
+                    <rect x="40" y="20" width="16" height="16" rx="4" fill="#235347" />
+                    <rect x="60" y="20" width="16" height="16" rx="4" fill="#235347" />
+                    <rect x="80" y="20" width="16" height="16" rx="4" fill="#235347" />
+                    <rect x="100" y="20" width="16" height="16" rx="4" fill="#E7E0D4" />
+                    <rect x="120" y="20" width="16" height="16" rx="4" fill="#235347" />
+
+                    <rect x="0" y="40" width="16" height="16" rx="4" fill="#C4BCB0" />
+                    <rect x="20" y="40" width="16" height="16" rx="4" fill="#235347" />
+                    <rect x="40" y="40" width="16" height="16" rx="4" fill="#235347" />
+                    <rect x="60" y="40" width="16" height="16" rx="4" fill="#6F685E" />
+                    <rect x="80" y="40" width="16" height="16" rx="4" fill="#235347" />
+                    <rect x="100" y="40" width="16" height="16" rx="4" fill="#235347" />
+                    <rect x="120" y="40" width="16" height="16" rx="4" fill="#235347" />
+                  </g>
+
+                  <line x1="196" y1="80" x2="196" y2="206" stroke="#E7E0D4" />
+                  <text x="216" y="94" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">Medal tapestry waffle (1 square = 1 medalist)</text>
+                  <g transform="translate(216, 108)">
+                    <rect x="0" y="0" width="10" height="10" rx="2" fill="#235347" />
+                    <rect x="14" y="0" width="10" height="10" rx="2" fill="#235347" />
+                    <rect x="28" y="0" width="10" height="10" rx="2" fill="#235347" />
+                    <rect x="42" y="0" width="10" height="10" rx="2" fill="#6F685E" />
+                    <rect x="56" y="0" width="10" height="10" rx="2" fill="#6F685E" />
+                    <rect x="70" y="0" width="10" height="10" rx="2" fill="#1E1E1E" />
+                    <rect x="84" y="0" width="10" height="10" rx="2" fill="#1E1E1E" />
+                    <rect x="98" y="0" width="10" height="10" rx="2" fill="#9E9689" />
+                    <rect x="112" y="0" width="10" height="10" rx="2" fill="#C4BCB0" />
+                    <rect x="126" y="0" width="10" height="10" rx="2" fill="#C4BCB0" />
+
+                    <rect x="0" y="14" width="10" height="10" rx="2" fill="#235347" />
+                    <rect x="14" y="14" width="10" height="10" rx="2" fill="#6F685E" />
+                    <rect x="28" y="14" width="10" height="10" rx="2" fill="#1E1E1E" />
+                    <rect x="42" y="14" width="10" height="10" rx="2" fill="#1E1E1E" />
+                    <rect x="56" y="14" width="10" height="10" rx="2" fill="#C4BCB0" />
+                    <rect x="70" y="14" width="10" height="10" rx="2" fill="#235347" />
+                    <rect x="84" y="14" width="10" height="10" rx="2" fill="#235347" />
+                    <rect x="98" y="14" width="10" height="10" rx="2" fill="#6F685E" />
+                    <rect x="112" y="14" width="10" height="10" rx="2" fill="#9E9689" />
+                    <rect x="126" y="14" width="10" height="10" rx="2" fill="#DDD6CA" />
+
+                    <rect x="0" y="28" width="10" height="10" rx="2" fill="#6F685E" />
+                    <rect x="14" y="28" width="10" height="10" rx="2" fill="#1E1E1E" />
+                    <rect x="28" y="28" width="10" height="10" rx="2" fill="#1E1E1E" />
+                    <rect x="42" y="28" width="10" height="10" rx="2" fill="#235347" />
+                    <rect x="56" y="28" width="10" height="10" rx="2" fill="#235347" />
+                    <rect x="70" y="28" width="10" height="10" rx="2" fill="#C4BCB0" />
+                    <rect x="84" y="28" width="10" height="10" rx="2" fill="#C4BCB0" />
+                    <rect x="98" y="28" width="10" height="10" rx="2" fill="#235347" />
+                    <rect x="112" y="28" width="10" height="10" rx="2" fill="#DDD6CA" />
+                    <rect x="126" y="28" width="10" height="10" rx="2" fill="#DDD6CA" />
+
+                    <text x="174" y="10" fill="#1E1E1E" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="600">United States</text>
+                    <rect x="252" y="2" width="128" height="8" rx="4" fill="#235347" />
+                    <text x="174" y="26" fill="#1E1E1E" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="600">China</text>
+                    <rect x="252" y="18" width="96" height="8" rx="4" fill="#4A776B" />
+                    <text x="174" y="42" fill="#1E1E1E" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="600">Great Britain</text>
+                    <rect x="252" y="34" width="72" height="8" rx="4" fill="#9E9689" />
+                  </g>
+
+                  <line x1="24" y1="212" x2="616" y2="212" stroke="#E7E0D4" />
+                  <text x="24" y="234" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">Medalist age swarm · men above / women below</text>
+                  <line x1="24" y1="286" x2="616" y2="286" stroke="#C4BCB0" stroke-width="1.2" />
+                  <circle cx="140" cy="276" r="3.5" fill="#9E9689" />
+                  <circle cx="176" cy="270" r="3.5" fill="#9E9689" />
+                  <circle cx="212" cy="276" r="3.5" fill="#6F685E" />
+                  <circle cx="240" cy="264" r="3.5" fill="#6F685E" />
+                  <circle cx="268" cy="274" r="3.5" fill="#6F685E" />
+                  <circle cx="294" cy="260" r="3.5" fill="#6F685E" />
+                  <circle cx="320" cy="272" r="3.5" fill="#9E9689" />
+                  <circle cx="364" cy="276" r="3.5" fill="#C4BCB0" />
+                  <circle cx="122" cy="296" r="3.5" fill="#235347" />
+                  <circle cx="154" cy="304" r="3.5" fill="#235347" />
+                  <circle cx="188" cy="296" r="3.5" fill="#235347" />
+                  <circle cx="224" cy="306" r="3.5" fill="#235347" />
+                  <circle cx="252" cy="296" r="3.5" fill="#235347" />
+                  <circle cx="282" cy="308" r="3.5" fill="#235347" />
+                  <circle cx="310" cy="298" r="3.5" fill="#235347" />
+                  <circle cx="344" cy="304" r="3.5" fill="#235347" />
+                  <line x1="258" y1="248" x2="258" y2="326" stroke="#235347" stroke-dasharray="3 2" stroke-width="1.2" />
+                  <text x="266" y="330" fill="#235347" font-family="JetBrains Mono, monospace" font-size="9.5">Median age</text>
+                </svg>
+              </div>
+              <div class="w-full hidden media-iframe-wrap"></div>
+            </div>
+          </article>
+
+          <!-- 03: MiniProject1 -->
+          <article class="project-row editorial-card grid grid-cols-1 lg:grid-cols-12 gap-8 p-6 sm:p-8 rounded-2xl bg-white" data-category="dataviz">
+            <div class="lg:col-span-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-xs mb-4">
+                  <span class="font-mono text-neutral-500">3 · MiniProject1</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-medium">Sports analytics</span>
+                </div>
+
+                <h3 class="font-serif text-2xl font-semibold tracking-tight text-ink">
+                  The Home Edge: Venue Advantage &amp; Rest Intervals
+                </h3>
+                <p class="mt-3 text-sm sm:text-[15px] leading-relaxed text-neutral-600">
+                  Ten-season quantitative study (2017–2026) of women’s college basketball
+                  measuring home-court advantage (+23.4 pp) and rest-interval recovery (+4.4 pp).
+                </p>
+
+                <dl class="mt-6 space-y-2.5 text-sm">
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Dataset</dt>
+                    <dd class="text-right text-ink"><span class="font-mono text-xs">52,759</span> games · <span class="font-mono text-xs">360</span> teams (3 datasets)</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Tech stack</dt>
+                    <dd class="text-right text-ink">Vanilla JavaScript, custom vector graphics</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Execution</dt>
+                    <dd class="text-right text-ink">Multi-section statistical essay</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2">
+                    <dt class="text-neutral-500 shrink-0">Fields</dt>
+                    <dd class="text-right text-ink">Distribution whiskers, scatter, 3×3 rest matrix</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="mt-6 pt-4 flex flex-wrap gap-3">
+                <a
+                  href="https://maceew.github.io/MiniProject1/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-4 py-2.5 rounded-xl bg-accent text-white hover:bg-accent-hover transition-colors duration-200 text-sm font-medium"
+                >
+                  Open live ↗
+                </a>
+                <button
+                  type="button"
+                  class="toggle-live-btn px-4 py-2.5 rounded-xl bg-linen text-ink hover:bg-neutral-200 transition-colors duration-200 text-sm font-medium"
+                  data-url="https://maceew.github.io/MiniProject1/"
+                  data-title="The Home Edge"
+                >
+                  Load interactive frame
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 rounded-xl bg-canvas p-4 sm:p-5 flex items-center justify-center media-slot">
+              <div class="w-full media-visual">
+                <svg viewBox="0 0 640 360" class="w-full h-auto" role="img" aria-label="The Home Edge college basketball preview diagram">
+                  <rect width="640" height="360" rx="12" fill="#FAF8F5" />
+                  <text x="24" y="28" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">Women’s basketball regular season (2017–2026) · 32 conferences</text>
+                  <line x1="24" y1="42" x2="616" y2="42" stroke="#E7E0D4" />
+
+                  <rect x="24" y="56" width="286" height="72" rx="10" fill="#FFFFFF" />
+                  <text x="38" y="78" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="10">Venue edge (home win 61.7% vs 38.3%)</text>
+                  <text x="38" y="112" fill="#235347" font-family="Fraunces, Georgia, serif" font-size="25" font-weight="600">+23.4 pp</text>
+
+                  <rect x="330" y="56" width="286" height="72" rx="10" fill="#FFFFFF" />
+                  <text x="344" y="78" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="10">Rest edge (2+ days off vs back-to-back)</text>
+                  <text x="344" y="112" fill="#1E1E1E" font-family="Fraunces, Georgia, serif" font-size="25" font-weight="600">+4.4 pp</text>
+
+                  <text x="24" y="158" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">Home vs. away win % (360 programs)</text>
+                  <line x1="24" y1="330" x2="356" y2="174" stroke="#C4BCB0" stroke-dasharray="4 3" stroke-width="1.2" />
+                  <circle cx="88" cy="298" r="3.5" fill="#C4BCB0" />
+                  <circle cx="118" cy="284" r="3.5" fill="#C4BCB0" />
+                  <circle cx="146" cy="264" r="4" fill="#6F685E" />
+                  <circle cx="176" cy="252" r="3.5" fill="#C4BCB0" />
+                  <circle cx="204" cy="236" r="4" fill="#1E1E1E" />
+                  <circle cx="236" cy="222" r="4" fill="#1E1E1E" />
+                  <circle cx="272" cy="202" r="4" fill="#235347" />
+                  <circle cx="304" cy="190" r="4" fill="#235347" />
+                  <circle cx="218" cy="244" r="6.5" fill="#235347" stroke="#FAF8F5" stroke-width="2" />
+                  <text x="230" y="248" fill="#1E1E1E" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="600">Purdue</text>
+                  <line x1="24" y1="334" x2="360" y2="334" stroke="#E7E0D4" />
+
+                  <line x1="380" y1="144" x2="380" y2="334" stroke="#E7E0D4" />
+                  <text x="400" y="158" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">3×3 home × away rest matrix</text>
+                  <g transform="translate(400, 174)">
+                    <rect x="0" y="0" width="68" height="44" rx="6" fill="#EFEAE1" />
+                    <rect x="74" y="0" width="68" height="44" rx="6" fill="#B5C9C3" />
+                    <rect x="148" y="0" width="68" height="44" rx="6" fill="#235347" />
+
+                    <rect x="0" y="50" width="68" height="44" rx="6" fill="#FFFFFF" />
+                    <rect x="74" y="50" width="68" height="44" rx="6" fill="#EFEAE1" />
+                    <rect x="148" y="50" width="68" height="44" rx="6" fill="#7CA398" />
+
+                    <rect x="0" y="100" width="68" height="44" rx="6" fill="#FFFFFF" />
+                    <rect x="74" y="100" width="68" height="44" rx="6" fill="#F5F2EC" />
+                    <rect x="148" y="100" width="68" height="44" rx="6" fill="#B5C9C3" />
+                  </g>
+                </svg>
+              </div>
+              <div class="w-full hidden media-iframe-wrap"></div>
+            </div>
+          </article>
+
+          <!-- 04: CGT353Project2 -->
+          <article class="project-row editorial-card grid grid-cols-1 lg:grid-cols-12 gap-8 p-6 sm:p-8 rounded-2xl bg-white" data-category="web">
+            <div class="lg:col-span-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-xs mb-4">
+                  <span class="font-mono text-neutral-500">4 · Cgt353Project2</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-linen text-neutral-700 font-medium">jQuery 4.0 · Interaction</span>
+                </div>
+
+                <h3 class="font-serif text-2xl font-semibold tracking-tight text-ink">
+                  The Inspector’s Eye Spy
+                </h3>
+                <p class="mt-3 text-sm sm:text-[15px] leading-relaxed text-neutral-600">
+                  Multi-difficulty Victorian hidden-object interface featuring a coordinate-tracked
+                  magnifying lens (pointer, touch, and keyboard arrow-key navigation) and live progress tracking.
+                </p>
+
+                <dl class="mt-6 space-y-2.5 text-sm">
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Dataset</dt>
+                    <dd class="text-right text-ink"><span class="font-mono text-xs">6</span> target artifacts · <span class="font-mono text-xs">3</span> difficulty modes</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Tech stack</dt>
+                    <dd class="text-right text-ink">Html5, Css3, jQuery 4.0</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Execution</dt>
+                    <dd class="text-right text-ink">Interactive lens inspection game</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2">
+                    <dt class="text-neutral-500 shrink-0">Fields</dt>
+                    <dd class="text-right text-ink">Magnifier viewport, clue riddles, checklist</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="mt-6 pt-4 flex flex-wrap gap-3">
+                <a
+                  href="https://maceew.github.io/CGT353Project2/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-4 py-2.5 rounded-xl bg-accent text-white hover:bg-accent-hover transition-colors duration-200 text-sm font-medium"
+                >
+                  Open live ↗
+                </a>
+                <button
+                  type="button"
+                  class="toggle-live-btn px-4 py-2.5 rounded-xl bg-linen text-ink hover:bg-neutral-200 transition-colors duration-200 text-sm font-medium"
+                  data-url="https://maceew.github.io/CGT353Project2/"
+                  data-title="The Inspector's Eye Spy"
+                >
+                  Load interactive frame
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 rounded-xl bg-canvas p-4 sm:p-5 flex items-center justify-center media-slot">
+              <div class="w-full media-visual">
+                <svg viewBox="0 0 640 360" class="w-full h-auto" role="img" aria-label="The Inspector's Eye Spy preview diagram">
+                  <rect width="640" height="360" rx="12" fill="#FAF8F5" />
+                  <text x="24" y="28" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">The collector’s study · coordinate lens inspector</text>
+                  <line x1="24" y1="42" x2="616" y2="42" stroke="#E7E0D4" />
+
+                  <rect x="24" y="56" width="372" height="280" rx="10" fill="#FFFFFF" />
+                  <line x1="24" y1="196" x2="396" y2="196" stroke="#F3EFE8" />
+                  <line x1="210" y1="56" x2="210" y2="336" stroke="#F3EFE8" />
+                  <circle cx="220" cy="186" r="56" fill="#FAF8F5" stroke="#1E1E1E" stroke-width="2" />
+                  <circle cx="220" cy="186" r="46" fill="none" stroke="#235347" stroke-width="1.2" stroke-dasharray="4 3" />
+                  <line x1="260" y1="226" x2="300" y2="266" stroke="#1E1E1E" stroke-width="5" stroke-linecap="round" />
+                  <circle cx="220" cy="186" r="4.5" fill="#235347" />
+
+                  <text x="418" y="70" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">Investigation progress · 67%</text>
+                  <rect x="418" y="82" width="198" height="8" rx="4" fill="#E7E0D4" />
+                  <rect x="418" y="82" width="132" height="8" rx="4" fill="#235347" />
+
+                  <g transform="translate(418, 108)" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5">
+                    <rect x="0" y="0" width="198" height="30" rx="7" fill="#E9F1EE" />
+                    <text x="12" y="19" fill="#235347" font-weight="600">✓ Silver trophy cup</text>
+                    <rect x="0" y="38" width="198" height="30" rx="7" fill="#E9F1EE" />
+                    <text x="12" y="57" fill="#235347" font-weight="600">✓ Antique pocket watch</text>
+                    <rect x="0" y="76" width="198" height="30" rx="7" fill="#FFFFFF" />
+                    <text x="12" y="95" fill="#5C574F">○ Brass microscope</text>
+                    <rect x="0" y="114" width="198" height="30" rx="7" fill="#FFFFFF" />
+                    <text x="12" y="133" fill="#5C574F">○ Ornate birdcage</text>
+                    <rect x="0" y="152" width="198" height="30" rx="7" fill="#FFFFFF" />
+                    <text x="12" y="171" fill="#5C574F">○ Yellow rubber duck</text>
+                    <rect x="0" y="190" width="198" height="30" rx="7" fill="#FFFFFF" />
+                    <text x="12" y="209" fill="#5C574F">○ Cat peeking</text>
+                  </g>
+                </svg>
+              </div>
+              <div class="w-full hidden media-iframe-wrap"></div>
+            </div>
+          </article>
+
+          <!-- 05: CGT353Project1 -->
+          <article class="project-row editorial-card grid grid-cols-1 lg:grid-cols-12 gap-8 p-6 sm:p-8 rounded-2xl bg-white" data-category="web">
+            <div class="lg:col-span-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-xs mb-4">
+                  <span class="font-mono text-neutral-500">5 · Cgt353Project1</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-linen text-neutral-700 font-medium">Vanilla JavaScript · Interface</span>
+                </div>
+
+                <h3 class="font-serif text-2xl font-semibold tracking-tight text-ink">
+                  Dog-Ears Bookshop
+                </h3>
+                <p class="mt-3 text-sm sm:text-[15px] leading-relaxed text-neutral-600">
+                  Multi-page curated bookshop interface pairing an interactive 10-title cover
+                  carousel with a genre-filtered bookshelf and slide-out curator drawer.
+                </p>
+
+                <dl class="mt-6 space-y-2.5 text-sm">
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Dataset</dt>
+                    <dd class="text-right text-ink"><span class="font-mono text-xs">10</span> curated titles · <span class="font-mono text-xs">4</span> genre shelves</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Tech stack</dt>
+                    <dd class="text-right text-ink">Html5, Css3, Vanilla JavaScript</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Execution</dt>
+                    <dd class="text-right text-ink">Multi-page carousel &amp; catalog filter</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2">
+                    <dt class="text-neutral-500 shrink-0">Fields</dt>
+                    <dd class="text-right text-ink">Slider navigation, deep-link focus, drawers</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="mt-6 pt-4 flex flex-wrap gap-3">
+                <a
+                  href="https://maceew.github.io/CGT353Project1/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-4 py-2.5 rounded-xl bg-accent text-white hover:bg-accent-hover transition-colors duration-200 text-sm font-medium"
+                >
+                  Open live ↗
+                </a>
+                <button
+                  type="button"
+                  class="toggle-live-btn px-4 py-2.5 rounded-xl bg-linen text-ink hover:bg-neutral-200 transition-colors duration-200 text-sm font-medium"
+                  data-url="https://maceew.github.io/CGT353Project1/"
+                  data-title="Dog-Ears Bookshop"
+                >
+                  Load interactive frame
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 rounded-xl bg-canvas p-4 sm:p-5 flex items-center justify-center media-slot">
+              <div class="w-full media-visual">
+                <svg viewBox="0 0 640 360" class="w-full h-auto" role="img" aria-label="Dog-Ears Bookshop carousel preview">
+                  <rect width="640" height="360" rx="12" fill="#FAF8F5" />
+                  <text x="24" y="28" fill="#5C574F" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">Carousel &amp; bookshelf architecture · 10 curated titles</text>
+                  <line x1="24" y1="42" x2="616" y2="42" stroke="#E7E0D4" />
+
+                  <rect x="64" y="102" width="84" height="148" rx="8" fill="#E7E0D4" />
+                  <rect x="164" y="88" width="96" height="176" rx="8" fill="#C4BCB0" />
+                  <rect x="276" y="72" width="110" height="208" rx="10" fill="#235347" />
+                  <rect x="294" y="92" width="74" height="4" rx="2" fill="#FAF8F5" fill-opacity="0.45" />
+                  <text x="331" y="136" text-anchor="middle" fill="#FAF8F5" font-family="Fraunces, Georgia, serif" font-size="12" font-weight="600">The Way</text>
+                  <text x="331" y="152" text-anchor="middle" fill="#FAF8F5" font-family="Fraunces, Georgia, serif" font-size="12" font-weight="600">of Kings</text>
+                  <rect x="402" y="88" width="96" height="176" rx="8" fill="#C4BCB0" />
+                  <rect x="514" y="102" width="84" height="148" rx="8" fill="#E7E0D4" />
+
+                  <line x1="24" y1="302" x2="616" y2="302" stroke="#E7E0D4" />
+                  <rect x="116" y="314" width="76" height="24" rx="8" fill="#235347" />
+                  <text x="154" y="330" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="600">All (10)</text>
+                  <rect x="200" y="314" width="106" height="24" rx="8" fill="#FFFFFF" />
+                  <text x="253" y="330" text-anchor="middle" fill="#1E1E1E" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5">Fantasy (4)</text>
+                  <rect x="314" y="314" width="106" height="24" rx="8" fill="#FFFFFF" />
+                  <text x="367" y="330" text-anchor="middle" fill="#1E1E1E" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5">Sci-fi (3)</text>
+                  <rect x="428" y="314" width="116" height="24" rx="8" fill="#FFFFFF" />
+                  <text x="486" y="330" text-anchor="middle" fill="#1E1E1E" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5">Clothbound (2)</text>
+                </svg>
+              </div>
+              <div class="w-full hidden media-iframe-wrap"></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Metrics Section (No Bullet Points, Diffused Cards) -->
+    <section id="skills" class="py-16 sm:py-20 bg-canvas">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="mb-10">
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-ink">
+            Skills &amp; metrics
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="editorial-card p-6 rounded-2xl bg-white flex flex-col justify-between">
+            <div class="flex items-baseline justify-between">
+              <span class="text-xs font-medium text-neutral-500">Visualization architecture</span>
+              <span class="font-mono text-sm font-medium text-accent">100%</span>
+            </div>
+            <div class="mt-4">
+              <h3 class="font-serif text-lg font-semibold text-ink">D3.js v7 &amp; custom vector charts</h3>
+              <p class="mt-1.5 text-sm text-neutral-600">
+                3/3 visualization builds featuring force graphs, beeswarms, waffles, and distribution whiskers.
+              </p>
+            </div>
+            <div class="mt-5 h-2 w-full rounded-full bg-linen overflow-hidden">
+              <div class="h-full rounded-full bg-accent w-full"></div>
+            </div>
+          </div>
+
+          <div class="editorial-card p-6 rounded-2xl bg-white flex flex-col justify-between">
+            <div class="flex items-baseline justify-between">
+              <span class="text-xs font-medium text-neutral-500">Front-end runtime</span>
+              <span class="font-mono text-sm font-medium text-accent">5 / 5</span>
+            </div>
+            <div class="mt-4">
+              <h3 class="font-serif text-lg font-semibold text-ink">Html5, Css3, JavaScript &amp; jQuery</h3>
+              <p class="mt-1.5 text-sm text-neutral-600">
+                Five live deployments built with responsive web layouts and keyboard accessibility.
+              </p>
+            </div>
+            <div class="mt-5 h-2 w-full rounded-full bg-linen overflow-hidden">
+              <div class="h-full rounded-full bg-accent w-full"></div>
+            </div>
+          </div>
+
+          <div class="editorial-card p-6 rounded-2xl bg-white flex flex-col justify-between">
+            <div class="flex items-baseline justify-between">
+              <span class="text-xs font-medium text-neutral-500">Data &amp; spreadsheets</span>
+              <span class="font-mono text-sm font-medium text-accent">59,305+</span>
+            </div>
+            <div class="mt-4">
+              <h3 class="font-serif text-lg font-semibold text-ink">Json, tabular data, Excel &amp; Sheets</h3>
+              <p class="mt-1.5 text-sm text-neutral-600">
+                52,759 basketball games and 6,546 music links alongside rubric and Brightspace grading.
+              </p>
+            </div>
+            <div class="mt-5 h-2 w-full rounded-full bg-linen overflow-hidden">
+              <div class="h-full rounded-full bg-accent w-[92%]"></div>
+            </div>
+          </div>
+
+          <div class="editorial-card p-6 rounded-2xl bg-white flex flex-col justify-between">
+            <div class="flex items-baseline justify-between">
+              <span class="text-xs font-medium text-neutral-500">Operations &amp; leadership</span>
+              <span class="font-mono text-sm font-medium text-accent">4 roles</span>
+            </div>
+            <div class="mt-4">
+              <h3 class="font-serif text-lg font-semibold text-ink">Management &amp; reconciliation</h3>
+              <p class="mt-1.5 text-sm text-neutral-600">
+                Shift leadership, cash handling, point-of-sale systems, and loss prevention compliance.
+              </p>
+            </div>
+            <div class="mt-5 h-2 w-full rounded-full bg-linen overflow-hidden">
+              <div class="h-full rounded-full bg-accent w-[88%]"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="py-16 sm:py-20 bg-linen">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="mb-10">
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-ink">
+            Experience &amp; education
+          </h2>
+        </div>
+
+        <div class="space-y-5">
+          <!-- Education -->
+          <div class="editorial-card grid grid-cols-1 lg:grid-cols-12 gap-6 p-6 sm:p-8 rounded-2xl bg-white">
+            <div class="lg:col-span-4 space-y-1">
+              <span class="inline-block font-mono text-xs px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-medium">
+                Expected May 2027
+              </span>
+              <div class="pt-2 font-semibold text-ink">Purdue University</div>
+              <div class="text-sm text-neutral-500">Polytechnic Institute · West Lafayette, Indiana</div>
+            </div>
+            <div class="lg:col-span-8">
+              <h3 class="font-serif text-xl font-semibold text-ink">
+                Bachelor of Data Visualization — Concentration: Data Analytics
+              </h3>
+              <p class="mt-2 text-sm sm:text-[15px] leading-relaxed text-neutral-600">
+                Senior standing in Computer Graphics Technology, focusing on interactive
+                information graphics, statistical visual storytelling, and front-end engineering.
+              </p>
+            </div>
+          </div>
+
+          <!-- Journey's -->
+          <div class="editorial-card grid grid-cols-1 lg:grid-cols-12 gap-6 p-6 sm:p-8 rounded-2xl bg-white">
+            <div class="lg:col-span-4 space-y-1">
+              <span class="font-mono text-xs text-neutral-500">May 2025 – Current</span>
+              <div class="pt-1 font-semibold text-ink">Journey’s</div>
+              <div class="text-sm text-neutral-500">Lafayette, Indiana</div>
+            </div>
+            <div class="lg:col-span-8">
+              <h3 class="font-serif text-xl font-semibold text-ink">Key Holder</h3>
+              <p class="mt-2 text-sm sm:text-[15px] leading-relaxed text-neutral-600">
+                Serve as Manager on Duty with full store operational accountability; supervise and
+                coach sales associates toward daily goals; manage end-of-day multi-register
+                reconciliation, till verification, cash deposits, and safe-drop compliance.
+              </p>
+            </div>
+          </div>
+
+          <!-- Purdue Math Grader -->
+          <div class="editorial-card grid grid-cols-1 lg:grid-cols-12 gap-6 p-6 sm:p-8 rounded-2xl bg-white">
+            <div class="lg:col-span-4 space-y-1">
+              <span class="font-mono text-xs text-neutral-500">August 2024 – May 2025</span>
+              <div class="pt-1 font-semibold text-ink">Purdue University Math Department</div>
+              <div class="text-sm text-neutral-500">West Lafayette, Indiana</div>
+            </div>
+            <div class="lg:col-span-8">
+              <h3 class="font-serif text-xl font-semibold text-ink">Grader</h3>
+              <p class="mt-2 text-sm sm:text-[15px] leading-relaxed text-neutral-600">
+                Graded quizzes and exams accurately against faculty rubrics and keys; recorded and
+                maintained quantitative grade books in Brightspace to ensure uniform student evaluation.
+              </p>
+            </div>
+          </div>
+
+          <!-- LCSC -->
+          <div class="editorial-card grid grid-cols-1 lg:grid-cols-12 gap-6 p-6 sm:p-8 rounded-2xl bg-white">
+            <div class="lg:col-span-4 space-y-1">
+              <span class="font-mono text-xs text-neutral-500">April 2021 – June 2021</span>
+              <div class="pt-1 font-semibold text-ink">Logansport Community School Corporation</div>
+              <div class="text-sm text-neutral-500">Logansport, Indiana</div>
+            </div>
+            <div class="lg:col-span-8">
+              <h3 class="font-serif text-xl font-semibold text-ink">Special Education Bus Aide</h3>
+              <p class="mt-2 text-sm sm:text-[15px] leading-relaxed text-neutral-600">
+                Maintained safe daily commute environments, verified lap belts and assistive
+                restraint functionality, and coordinated student loading and unloading protocols.
+              </p>
+            </div>
+          </div>
+
+          <!-- Torrid -->
+          <div class="editorial-card grid grid-cols-1 lg:grid-cols-12 gap-6 p-6 sm:p-8 rounded-2xl bg-white">
+            <div class="lg:col-span-4 space-y-1">
+              <span class="font-mono text-xs text-neutral-500">July 2020 – May 2021</span>
+              <div class="pt-1 font-semibold text-ink">Torrid</div>
+              <div class="text-sm text-neutral-500">Lafayette, Indiana</div>
+            </div>
+            <div class="lg:col-span-8">
+              <h3 class="font-serif text-xl font-semibold text-ink">Store Associate</h3>
+              <p class="mt-2 text-sm sm:text-[15px] leading-relaxed text-neutral-600">
+                Managed point-of-sale transactions, inventory operations, clerical duties, and
+                consultative customer service backed by product knowledge.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 sm:py-20 bg-canvas">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="mb-8">
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-ink">
+            Contact
+          </h2>
+        </div>
+
+        <div class="editorial-card grid grid-cols-1 lg:grid-cols-12 gap-8 items-center p-8 sm:p-10 rounded-2xl bg-white">
+          <div class="lg:col-span-7">
+            <p class="text-base sm:text-lg text-neutral-600 leading-relaxed max-w-xl">
+              Available for Data Visualization, Data Analytics, and Front-End Engineering internships
+              or post-graduation opportunities (graduating May 2027).
+            </p>
+          </div>
+          <div class="lg:col-span-5 flex flex-wrap items-center gap-3">
+            <a
+              href="mailto:maceew2001@gmail.com"
+              class="px-5 py-3 rounded-xl bg-accent text-white hover:bg-accent-hover transition-colors duration-200 text-sm font-semibold"
+            >
+              maceew2001@gmail.com
+            </a>
+            <button
+              type="button"
+              id="copyEmailBtn"
+              class="px-5 py-3 rounded-xl bg-linen text-ink hover:bg-neutral-200 transition-colors duration-200 text-sm font-semibold"
+            >
+              Copy email
+            </button>
+            <a
+              href="./Resume%202025.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-4 py-3 rounded-xl text-accent hover:bg-accent-soft transition-colors duration-200 text-sm font-semibold"
+            >
+              Resume.pdf ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-linen py-10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-wrap items-center justify-between gap-4 text-sm text-neutral-600">
+      <span class="font-serif font-medium text-ink">Macee Weisenburger · Purdue University</span>
+      <div class="flex flex-wrap gap-x-6 gap-y-2">
+        <a href="https://maceew.github.io/MiniProject2/" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors duration-200">MiniProject2</a>
+        <a href="https://maceew.github.io/470FinalProject/" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors duration-200">470FinalProject</a>
+        <a href="https://maceew.github.io/MiniProject1/" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors duration-200">MiniProject1</a>
+        <a href="https://maceew.github.io/CGT353Project2/" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors duration-200">Cgt353Project2</a>
+        <a href="https://maceew.github.io/CGT353Project1/" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors duration-200">Cgt353Project1</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
