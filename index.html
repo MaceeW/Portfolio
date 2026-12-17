@@ -116,7 +116,7 @@
             </div>
             <div class="flex justify-between items-baseline gap-4">
               <span class="text-neutral-500">Published builds</span>
-              <span class="font-mono text-xs px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-medium">5 live projects</span>
+              <span class="font-mono text-xs px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-medium">6 projects</span>
             </div>
           </div>
 
@@ -140,10 +140,10 @@
 
           <div class="inline-flex flex-wrap items-center gap-1.5 p-1.5 rounded-xl bg-white/80 editorial-shadow-sm text-sm font-medium" role="toolbar" aria-label="Filter projects">
             <button type="button" class="filter-btn px-4 py-2 rounded-lg bg-accent text-white transition-colors duration-200" data-filter="all">
-              All <span class="font-mono text-xs opacity-85 ml-1">5</span>
+              All <span class="font-mono text-xs opacity-85 ml-1">6</span>
             </button>
             <button type="button" class="filter-btn px-4 py-2 rounded-lg text-neutral-600 hover:bg-linen transition-colors duration-200" data-filter="dataviz">
-              Data visualization <span class="font-mono text-xs opacity-75 ml-1">3</span>
+              Data visualization <span class="font-mono text-xs opacity-75 ml-1">4</span>
             </button>
             <button type="button" class="filter-btn px-4 py-2 rounded-lg text-neutral-600 hover:bg-linen transition-colors duration-200" data-filter="web">
               Interactive web <span class="font-mono text-xs opacity-75 ml-1">2</span>
@@ -154,12 +154,98 @@
         <!-- Editorial Project Cards -->
         <div id="projectsList" class="space-y-8">
 
-          <!-- 01: MiniProject2 -->
+          <!-- 01: Earth's Mantle Convection -->
           <article class="project-row editorial-card grid grid-cols-1 lg:grid-cols-12 gap-8 p-6 sm:p-8 rounded-2xl bg-white" data-category="dataviz">
             <div class="lg:col-span-5 xl:col-span-4 flex flex-col justify-between">
               <div>
                 <div class="flex items-center justify-between text-xs mb-4">
-                  <span class="font-mono text-neutral-500">1 · MiniProject2</span>
+                  <span class="font-mono text-neutral-500">01 · SciVis 2021</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-medium">ParaView · 3D &amp; Streamlines</span>
+                </div>
+
+                <h3 class="font-serif text-2xl font-semibold tracking-tight text-ink">
+                  Earth’s Mantle Convection: Plumes &amp; Flow
+                </h3>
+                <p class="mt-3 text-sm sm:text-[15px] leading-relaxed text-neutral-600">
+                  Scientific visualization of heat-driven mantle circulation across 500 million years,
+                  pairing a 3D spherical cutaway animation with 2D equatorial velocity streamlines.
+                </p>
+
+                <dl class="mt-6 space-y-2.5 text-sm">
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Dataset</dt>
+                    <dd class="text-right text-ink"><span class="font-mono text-xs">251</span> timesteps · <span class="font-mono text-xs">500 Myr</span> (<span class="font-mono text-xs">293–3,607 K</span>)</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Tech stack</dt>
+                    <dd class="text-right text-ink">ParaView, OSPRay, StreamTracer</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2 border-b border-neutral-100">
+                    <dt class="text-neutral-500 shrink-0">Execution</dt>
+                    <dd class="text-right text-ink">32 s 1080p animation &amp; 10 slice views</dd>
+                  </div>
+                  <div class="flex justify-between gap-4 py-2">
+                    <dt class="text-neutral-500 shrink-0">Fields</dt>
+                    <dd class="text-right text-ink">Isosurfaces, flow glyphs, streamlines</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="mt-6 pt-4 flex flex-wrap gap-3">
+                <a
+                  href="./mantle-convection.html"
+                  class="px-4 py-2.5 rounded-xl bg-accent text-white hover:bg-accent-hover transition-colors duration-200 text-sm font-medium"
+                >
+                  Open case study →
+                </a>
+                <button
+                  type="button"
+                  class="toggle-live-btn px-4 py-2.5 rounded-xl bg-linen text-ink hover:bg-neutral-200 transition-colors duration-200 text-sm font-medium"
+                  data-url="./mantle-convection.html"
+                  data-title="Earth's Mantle Convection"
+                >
+                  Load interactive frame
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 xl:col-span-8 rounded-xl bg-canvas p-4 sm:p-6 flex items-center justify-center media-slot">
+              <div class="w-full media-visual">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="rounded-xl overflow-hidden bg-[#4E5668]">
+                    <img
+                      src="./assets/mantle/slices/slice-01.jpeg"
+                      alt="Equatorial cross-section slice 1 showing velocity streamlines and thermal anomalies"
+                      class="w-full h-auto block"
+                    />
+                    <div class="px-3.5 py-2.5 bg-white text-xs text-neutral-600 flex justify-between">
+                      <span>Equatorial slice 1 · StreamTracer</span>
+                      <span class="font-mono text-accent">Step 01</span>
+                    </div>
+                  </div>
+                  <div class="rounded-xl overflow-hidden bg-[#4E5668]">
+                    <img
+                      src="./assets/mantle/slices/slice-08.jpeg"
+                      alt="Equatorial cross-section slice 8 showing broad lateral mixing and streamlines"
+                      class="w-full h-auto block"
+                    />
+                    <div class="px-3.5 py-2.5 bg-white text-xs text-neutral-600 flex justify-between">
+                      <span>Equatorial slice 8 · Lateral mixing</span>
+                      <span class="font-mono text-accent">Step 175</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="w-full hidden media-iframe-wrap"></div>
+            </div>
+          </article>
+
+          <!-- 02: MiniProject2 -->
+          <article class="project-row editorial-card grid grid-cols-1 lg:grid-cols-12 gap-8 p-6 sm:p-8 rounded-2xl bg-white" data-category="dataviz">
+            <div class="lg:col-span-5 xl:col-span-4 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-xs mb-4">
+                  <span class="font-mono text-neutral-500">02 · MiniProject2</span>
                   <span class="px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-medium">D3.js v7 · Network</span>
                 </div>
 
@@ -268,7 +354,7 @@
             <div class="lg:col-span-5 xl:col-span-4 flex flex-col justify-between">
               <div>
                 <div class="flex items-center justify-between text-xs mb-4">
-                  <span class="font-mono text-neutral-500">2 · 470FinalProject</span>
+                  <span class="font-mono text-neutral-500">03 · 470FinalProject</span>
                   <span class="px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-medium">Course 470 · Capstone</span>
                 </div>
 
@@ -434,7 +520,7 @@
             <div class="lg:col-span-5 xl:col-span-4 flex flex-col justify-between">
               <div>
                 <div class="flex items-center justify-between text-xs mb-4">
-                  <span class="font-mono text-neutral-500">3 · MiniProject1</span>
+                  <span class="font-mono text-neutral-500">04 · MiniProject1</span>
                   <span class="px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-medium">Sports analytics</span>
                 </div>
 
@@ -541,7 +627,7 @@
             <div class="lg:col-span-5 xl:col-span-4 flex flex-col justify-between">
               <div>
                 <div class="flex items-center justify-between text-xs mb-4">
-                  <span class="font-mono text-neutral-500">4 · Cgt353Project2</span>
+                  <span class="font-mono text-neutral-500">05 · Cgt353Project2</span>
                   <span class="px-2.5 py-1 rounded-lg bg-linen text-neutral-700 font-medium">jQuery 4.0 · Interaction</span>
                 </div>
 
@@ -637,7 +723,7 @@
             <div class="lg:col-span-5 xl:col-span-4 flex flex-col justify-between">
               <div>
                 <div class="flex items-center justify-between text-xs mb-4">
-                  <span class="font-mono text-neutral-500">5 · Cgt353Project1</span>
+                  <span class="font-mono text-neutral-500">06 · Cgt353Project1</span>
                   <span class="px-2.5 py-1 rounded-lg bg-linen text-neutral-700 font-medium">Vanilla JavaScript · Interface</span>
                 </div>
 
@@ -740,9 +826,9 @@
               <span class="font-mono text-sm font-medium text-accent">100%</span>
             </div>
             <div class="mt-4">
-              <h3 class="font-serif text-lg font-semibold text-ink">D3.js v7 &amp; custom vector charts</h3>
+              <h3 class="font-serif text-lg font-semibold text-ink">ParaView, D3.js v7 &amp; vector charts</h3>
               <p class="mt-1.5 text-sm text-neutral-600">
-                3/3 visualization builds featuring force graphs, beeswarms, waffles, and distribution whiskers.
+                4/4 visualization builds featuring 3D isosurfaces, streamlines, force graphs, beeswarms, and waffles.
               </p>
             </div>
             <div class="mt-5 h-2 w-full rounded-full bg-linen overflow-hidden">
@@ -752,13 +838,13 @@
 
           <div class="editorial-card p-6 rounded-2xl bg-white flex flex-col justify-between">
             <div class="flex items-baseline justify-between">
-              <span class="text-xs font-medium text-neutral-500">Front-end runtime</span>
-              <span class="font-mono text-sm font-medium text-accent">5 / 5</span>
+              <span class="text-xs font-medium text-neutral-500">Front-end &amp; media</span>
+              <span class="font-mono text-sm font-medium text-accent">6 / 6</span>
             </div>
             <div class="mt-4">
               <h3 class="font-serif text-lg font-semibold text-ink">Html5, Css3, JavaScript &amp; jQuery</h3>
               <p class="mt-1.5 text-sm text-neutral-600">
-                Five live deployments built with responsive web layouts and keyboard accessibility.
+                Six portfolio builds combining responsive web layouts, keyboard accessibility, and interactive media.
               </p>
             </div>
             <div class="mt-5 h-2 w-full rounded-full bg-linen overflow-hidden">
@@ -947,6 +1033,7 @@
     <div class="w-full max-w-[1600px] mx-auto px-5 sm:px-10 lg:px-14 flex flex-wrap items-center justify-between gap-4 text-sm text-neutral-600">
       <span class="font-serif font-medium text-ink">Macee Weisenburger · Purdue University</span>
       <div class="flex flex-wrap gap-x-6 gap-y-2">
+        <a href="./mantle-convection.html" class="hover:text-accent transition-colors duration-200">Mantle convection</a>
         <a href="https://maceew.github.io/MiniProject2/" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors duration-200">MiniProject2</a>
         <a href="https://maceew.github.io/470FinalProject/" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors duration-200">470FinalProject</a>
         <a href="https://maceew.github.io/MiniProject1/" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors duration-200">MiniProject1</a>
