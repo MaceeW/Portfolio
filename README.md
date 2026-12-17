@@ -1,4 +1,4 @@
-# Macee Weisenburger — Data Visualization Portfolio
+# Macee Weisenburger Data Visualization Portfolio
 
 A portfolio showcasing my work in data visualization, interactive graphics, web development, and data analytics.
 
